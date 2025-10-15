@@ -1,0 +1,27 @@
+{
+  "name": "express-blog-intro",
+  "version": "1.0.0",
+  "description": "personal blog ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "watch": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Giuseppe11S/express-blog-intro.git"
+  },
+  "keywords": [
+    "blog"
+  ],
+  "author": "Giuseppe11S",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Giuseppe11S/express-blog-intro/issues"
+  },
+  "homepage": "https://github.com/Giuseppe11S/express-blog-intro#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
